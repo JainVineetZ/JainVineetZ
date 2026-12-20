@@ -10,12 +10,17 @@
 
 <br/><br/>
 
-<img alt="About Vineet Jain — VIT Bhopal University, 8.37 CGPA, graduating 2027, featuring virat-kirana-biller" src="./assets/about-glass.svg" width="100%" />
+<img alt="About Vineet Jain — VIT Bhopal University, 8.37 CGPA, graduating 2027" src="./assets/about-glass.svg" width="100%" />
+
+<br/><br/>
+
+<!-- Private Build Showcase (No Repo URL) -->
+<img alt="Inventory Manager &amp; Biller — Private Build · PWA — Mobile-first inventory &amp; billing PWA with QR scanning and thermal receipt printing (Supabase, Vercel, Google OAuth)" src="./assets/private-build.svg" width="100%" />
 
 <br/><br/>
 
 <a href="https://github.com/JainVineetZ?tab=repositories">
-  <img alt="Popular Repositories — MilkMitra, USB-Camera, PRAGATI, StressSense-AI, MemoryCompanion, ParkPulse" src="./assets/repos-glass.svg" width="100%" />
+  <img alt="Popular Public Repositories — MilkMitra, USB-Camera, PRAGATI, StressSense-AI, MemoryCompanion, ParkPulse" src="./assets/repos-glass.svg" width="100%" />
 </a>
 
 <p>

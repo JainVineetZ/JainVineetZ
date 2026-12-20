@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="136" viewBox="0 0 860 136" fill="none" role="img" aria-label="About Vineet Jain &amp; Featured Highlights">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="116" viewBox="0 0 860 116" fill="none" role="img" aria-label="About Vineet Jain">
   <defs>
-    <clipPath id="ag-clip"><rect x="1" y="1" width="858" height="134" rx="22"/></clipPath>
-    <linearGradient id="ag-bg" x1="0" y1="0" x2="860" y2="136" gradientUnits="userSpaceOnUse">
+    <clipPath id="ag-clip"><rect x="1" y="1" width="858" height="114" rx="22"/></clipPath>
+    <linearGradient id="ag-bg" x1="0" y1="0" x2="860" y2="116" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050811"/>
       <stop offset="100%" stop-color="#070B16"/>
     </linearGradient>
@@ -13,11 +13,11 @@
       <stop offset="0%" stop-color="#082F49" stop-opacity="0.42"/>
       <stop offset="100%" stop-color="#082F49" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="ag-glass" x1="0" y1="0" x2="860" y2="136" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ag-glass" x1="0" y1="0" x2="860" y2="116" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.056"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.032"/>
     </linearGradient>
-    <linearGradient id="ag-rim" x1="0" y1="0" x2="860" y2="136" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ag-rim" x1="0" y1="0" x2="860" y2="116" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
       <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
@@ -25,10 +25,10 @@
   </defs>
 
   <g clip-path="url(#ag-clip)">
-    <rect width="860" height="136" fill="url(#ag-bg)"/>
-    <rect width="860" height="136" fill="url(#ag-glow)"/>
-    <rect width="860" height="136" fill="url(#ag-glow-2)"/>
-    <rect width="860" height="136" fill="url(#ag-glass)"/>
+    <rect width="860" height="116" fill="url(#ag-bg)"/>
+    <rect width="860" height="116" fill="url(#ag-glow)"/>
+    <rect width="860" height="116" fill="url(#ag-glow-2)"/>
+    <rect width="860" height="116" fill="url(#ag-glass)"/>
     <line x1="30" y1="1.5" x2="830" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1"/>
 
     <text x="34" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#64748B" letter-spacing="2">ABOUT</text>
@@ -38,9 +38,6 @@
     <text x="34" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">
       Building full-stack, mobile, and AI-driven products while preparing for <tspan fill="#F8FAFC" font-weight="600">Data Engineering</tspan>.
     </text>
-    <text x="34" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">
-      Featured highlight: <tspan fill="#38BDF8" font-weight="600">virat-kirana-biller</tspan> — Mobile-first inventory &amp; billing PWA with QR scanning and thermal receipt printing.
-    </text>
   </g>
-  <rect x="1" y="1" width="858" height="134" rx="22" stroke="url(#ag-rim)" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="114" rx="22" stroke="url(#ag-rim)" stroke-width="1"/>
 </svg>
