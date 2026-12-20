@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="252" viewBox="0 0 860 252" fill="none" role="img" aria-label="Vineet Jain — Integrated M.Tech in AI &amp; ML, Full-Stack &amp; Data Engineering">
+  <defs>
+    <clipPath id="hl-clip">
+      <rect x="1" y="1" width="858" height="250" rx="22"/>
+    </clipPath>
+
+    <linearGradient id="hl-bg" x1="0" y1="0" x2="860" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+
+    <radialGradient id="hl-orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hl-orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hl-orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#A5B4FC" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="hl-glass-fill" x1="0" y1="0" x2="860" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <linearGradient id="hl-rim" x1="0" y1="0" x2="860" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.32"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#94A3B8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.24"/>
+    </linearGradient>
+
+    <linearGradient id="hl-inner-rim" x1="16" y1="16" x2="844" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="hl-title" x1="0" y1="90" x2="0" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+
+    <linearGradient id="hl-sheen" x1="0" y1="0" x2="360" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="hl-prism-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <pattern id="hl-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#0F172A" fill-opacity="0.032"/>
+    </pattern>
+
+    <filter id="hl-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+
+  <style>
+    .hl-pulse-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: hl-pulse 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    .hl-orb-a {
+      animation: hl-drift-a 12s ease-in-out infinite alternate;
+    }
+    .hl-orb-b {
+      animation: hl-drift-b 15s ease-in-out infinite alternate;
+    }
+    .hl-float {
+      animation: hl-float-y 7s ease-in-out infinite alternate;
+    }
+    @keyframes hl-pulse {
+      0% { transform: scale(0.95); opacity: 0.72; }
+      70% { transform: scale(2.15); opacity: 0; }
+      100% { transform: scale(2.15); opacity: 0; }
+    }
+    @keyframes hl-drift-a {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(26px, 14px); }
+    }
+    @keyframes hl-drift-b {
+      0% { transform: translate(0px, 0px); }
+      100% { transform: translate(-24px, -12px); }
+    }
+    @keyframes hl-float-y {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-6px); }
+    }
+  </style>
+
+  <!-- Outer Rounded Canvas -->
+  <g clip-path="url(#hl-clip)">
+    <rect x="0" y="0" width="860" height="252" fill="url(#hl-bg)"/>
+
+    <!-- Subtle Mesh Gradient Ambient Orbs -->
+    <g filter="url(#hl-blur)">
+      <ellipse class="hl-orb-a" cx="170" cy="48" rx="230" ry="150" fill="url(#hl-orb1)"/>
+      <ellipse class="hl-orb-b" cx="725" cy="192" rx="260" ry="165" fill="url(#hl-orb2)"/>
+      <ellipse cx="480" cy="20" rx="180" ry="110" fill="url(#hl-orb3)"/>
+    </g>
+
+    <!-- Ultra-Faint Micro Dot Matrix -->
+    <rect x="0" y="0" width="860" height="252" fill="url(#hl-dots)"/>
+
+    <!-- Inner Frosted Liquid Glass Card Surface -->
+    <rect x="16" y="16" width="828" height="220" rx="18" fill="url(#hl-glass-fill)" stroke="url(#hl-inner-rim)" stroke-width="1"/>
+
+    <!-- Top Specular Liquid Glass Sheen -->
+    <path d="M 34 17 H 826 A 17 17 0 0 1 843 34 V 78 Q 430 108 17 72 V 34 A 17 17 0 0 1 34 17 Z" fill="url(#hl-sheen)"/>
+
+    <!-- Right-side Minimal Floating Glass Prism Accent -->
+    <g transform="translate(684, 96)">
+      <g class="hl-float">
+        <rect x="0" y="0" width="106" height="106" rx="26" transform="rotate(14 53 53)"
+              fill="#FFFFFF" fill-opacity="0.60"
+              stroke="#0284C7" stroke-opacity="0.30" stroke-width="1"/>
+        <rect x="17" y="17" width="72" height="72" rx="18" transform="rotate(-12 53 53)"
+              fill="url(#hl-prism-grad)"
+              stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1"/>
+        <!-- 4-point subtle AI sparkle emblem -->
+        <path d="M53 31 L57.0 49.0 L75 53 L57.0 57.0 L53 75 L49.0 57.0 L31 53 L49.0 49.0 Z"
+              fill="#0284C7" fill-opacity="0.86"/>
+        <circle cx="53" cy="53" r="3" fill="#FFFFFF" fill-opacity="0.92"/>
+      </g>
+    </g>
+
+    <!-- Live Status Glass Pill -->
+    <g transform="translate(46, 44)">
+      <rect x="0" y="0" width="222" height="28" rx="14"
+            fill="#0EA5E9" fill-opacity="0.10"
+            stroke="#0284C7" stroke-opacity="0.28" stroke-width="1"/>
+      <circle class="hl-pulse-ring" cx="16" cy="14" r="4.2" fill="#059669"/>
+      <circle cx="16" cy="14" r="3.5" fill="#059669"/>
+      <text x="29" y="17.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600"
+            fill="#0369A1" letter-spacing="0.15">Open to Opportunities • 2027</text>
+    </g>
+
+    <!-- Top-right Minimal Metadata Chip -->
+    <g transform="translate(658, 44)">
+      <rect x="0" y="0" width="152" height="28" rx="14"
+            fill="#FFFFFF" fill-opacity="0.72"
+            stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1"/>
+      <text x="76" y="17.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500"
+            fill="#334155" letter-spacing="0.2">VIT Bhopal  •  AI &amp; ML</text>
+    </g>
+
+    <!-- Main Hero Name -->
+    <text x="46" y="138" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700"
+          fill="url(#hl-title)" letter-spacing="-1.4">Vineet Jain</text>
+
+    <!-- Subtitle Role Line -->
+    <text x="48" y="168" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500"
+          fill="#475569" letter-spacing="-0.1">Integrated M.Tech in AI &amp; ML<tspan fill="#0284C7" font-weight="600">  •  </tspan>Full-Stack &amp; Data Engineering</text>
+
+    <!-- Hairline Glass Divider -->
+    <line x1="48" y1="191" x2="632" y2="191" stroke="#0F172A" stroke-opacity="0.08" stroke-width="1"/>
+
+    <!-- Minimal Bottom Meta Row -->
+    <text x="48" y="213" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#64748B" letter-spacing="0.25">
+      <tspan fill="#475569">8.37 CGPA</tspan>
+      <tspan fill="#64748B">  ·  </tspan>
+      <tspan>Graduating 2027</tspan>
+      <tspan fill="#64748B">  ·  </tspan>
+      <tspan>India</tspan>
+      <tspan fill="#64748B">  ·  </tspan>
+      <tspan fill="#4F46E5">@JainVineetZ</tspan>
+    </text>
+  </g>
+
+  <!-- Crisp Outer 1px Specular Glass Border -->
+  <rect x="1" y="1" width="858" height="250" rx="22" stroke="url(#hl-rim)" stroke-width="1.2"/>
+</svg>
