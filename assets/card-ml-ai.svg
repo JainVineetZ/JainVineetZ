@@ -1,95 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="154" viewBox="0 0 860 154" fill="none" role="img" aria-label="ML &amp; AI Systems">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="148" viewBox="0 0 860 148" fill="none" role="img" aria-label="ML &amp; AI Systems">
   <defs>
-    <clipPath id="mad-clip">
-      <rect x="1" y="1" width="858" height="152" rx="20"/>
-    </clipPath>
-    <linearGradient id="mad-bg" x1="0" y1="0" x2="860" y2="154" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#0F1626"/>
+    <clipPath id="ml-clip"><rect x="1" y="1" width="858" height="146" rx="20"/></clipPath>
+    <linearGradient id="ml-bg" x1="0" y1="0" x2="860" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070C"/><stop offset="100%" stop-color="#080C15"/>
     </linearGradient>
-    <radialGradient id="mad-glow1" cx="12%" cy="22%" r="50%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="ml-g1" cx="10%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.22"/><stop offset="100%" stop-color="#312E81" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="mad-glow2" cx="88%" cy="78%" r="50%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <radialGradient id="ml-g2" cx="88%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.20"/><stop offset="100%" stop-color="#1E3A8A" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="mad-glass" x1="0" y1="0" x2="860" y2="154" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.085"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.025"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+    <linearGradient id="ml-glass" x1="0" y1="0" x2="860" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.032"/>
     </linearGradient>
-    <linearGradient id="mad-rim" x1="0" y1="0" x2="860" y2="154" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.30"/>
-    </linearGradient>
-    <linearGradient id="mad-icon-grad" x1="0" y1="0" x2="42" y2="42" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.18"/>
+    <linearGradient id="ml-rim" x1="0" y1="0" x2="860" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4285F4" stop-opacity="0.26"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/><stop offset="100%" stop-color="#9B72CB" stop-opacity="0.26"/>
     </linearGradient>
   </defs>
-
-  <g clip-path="url(#mad-clip)">
-    <rect width="860" height="154" fill="url(#mad-bg)"/>
-    <rect width="860" height="154" fill="url(#mad-glow1)"/>
-    <rect width="860" height="154" fill="url(#mad-glow2)"/>
-    <rect width="860" height="154" fill="url(#mad-glass)"/>
-
-    <!-- Top Specular Edge -->
-    <line x1="28" y1="1.5" x2="832" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
-
-    <!-- Icon Glass Tile -->
-    <rect x="24" y="26" width="42" height="42" rx="12"
-          fill="url(#mad-icon-grad)"
-          stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1"/>
-    <g transform="translate(34, 36)" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <circle cx="11" cy="3" r="2.2"/>
-      <circle cx="3.5" cy="11" r="2.2"/>
-      <circle cx="18.5" cy="11" r="2.2"/>
-      <circle cx="11" cy="19" r="2.2"/>
-      <path d="M9.4 4.6 L5.1 9.4 M12.6 4.6 L16.9 9.4 M5.1 12.6 L9.4 17.4 M16.9 12.6 L12.6 17.4 M5.7 11 H16.3" stroke-opacity="0.85"/>
-    </g>
-
-    <!-- Title + Pill -->
-    <text x="80" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4">ML &amp; AI Systems</text>
-
-    <rect x="246" y="29" width="84" height="23" rx="11.5"
-          fill="#FFFFFF" fill-opacity="0.065"
-          stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-    <text x="288" y="44" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#38BDF8" letter-spacing="0.2">Applied AI</text>
-
-    <!-- Right Action Pill -->
-    <rect x="708" y="28" width="126" height="28" rx="14"
-          fill="#38BDF8" fill-opacity="0.10"
-          stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
-    <text x="771" y="45.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#E0F2FE" letter-spacing="0.1">Explore repos  ↗</text>
-
-    <!-- Description -->
-    <text x="80" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" font-weight="400" fill="#94A3B8">
-      Deep learning &amp; ANN models for heart failure prediction &amp; digit recognition, plus full-stack apps powered by the Gemini API.
-    </text>
-    <text x="80" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="400" fill="#64748B">
-      Includes <tspan fill="#94A3B8">LungSight</tspan> · <tspan fill="#94A3B8">AutoSense</tspan> · <tspan fill="#94A3B8">MemoryCompanion</tspan> · <tspan fill="#94A3B8">ParkPulse</tspan> · <tspan fill="#94A3B8">StressSense-AI</tspan> · <tspan fill="#94A3B8">AI-EcommerceAnalytics</tspan>
-    </text>
-
-    <!-- Tech Chips -->
-    <rect x="80" y="108" width="52" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-  <text x="106.0" y="123.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#B8C5D6" letter-spacing="0.1">Python</text>
-  <rect x="139" y="108" width="58" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-  <text x="168.0" y="123.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#B8C5D6" letter-spacing="0.1">PyTorch</text>
-  <rect x="204" y="108" width="75" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-  <text x="241.5" y="123.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#B8C5D6" letter-spacing="0.1">TensorFlow</text>
-  <rect x="286" y="108" width="35" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-  <text x="303.5" y="123.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#B8C5D6" letter-spacing="0.1">ANN</text>
-  <rect x="328" y="108" width="75" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-  <text x="365.5" y="123.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#B8C5D6" letter-spacing="0.1">Gemini API</text>
-  <rect x="410" y="108" width="104" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-  <text x="462.0" y="123.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#B8C5D6" letter-spacing="0.1">Computer Vision</text>
-  <rect x="521" y="108" width="127" height="23" rx="11.5" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1"/>
-  <text x="584.5" y="123.1" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#B8C5D6" letter-spacing="0.1">SQL &amp; Analytics</text>
+  <g clip-path="url(#ml-clip)">
+    <rect width="860" height="148" fill="url(#ml-bg)"/>
+    <rect width="860" height="148" fill="url(#ml-g1)"/>
+    <rect width="860" height="148" fill="url(#ml-g2)"/>
+    <rect width="860" height="148" fill="url(#ml-glass)"/>
+    <line x1="28" y1="1.5" x2="832" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="30" y="42" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC" letter-spacing="-0.4">ML &amp; AI Systems</text>
+    <rect x="196" y="24" width="82" height="23" rx="11.5" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+    <text x="237" y="39" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#38BDF8">Applied AI</text>
+    <rect x="692" y="23" width="138" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+    <text x="761" y="39.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="600" fill="#E2E8F0">View repositories ↗</text>
+    <text x="30" y="69" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">ANN models for heart failure prediction and digit recognition, plus full-stack apps with Gemini API.</text>
+    <text x="30" y="89" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">LungSight · AutoSense · MemoryCompanion · ParkPulse · StressSense-AI · AI-EcommerceAnalytics</text>
+    <rect x="30" y="105" width="52" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="56.0" y="120.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">Python</text>
+    <rect x="89" y="105" width="59" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="118.5" y="120.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">PyTorch</text>
+    <rect x="155" y="105" width="76" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="193.0" y="120.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">TensorFlow</text>
+    <rect x="238" y="105" width="38" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="257.0" y="120.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">ANN</text>
+    <rect x="283" y="105" width="70" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="318.0" y="120.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">Gemini API</text>
+    <rect x="360" y="105" width="121" height="24" rx="12.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="420.5" y="120.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">SQL &amp; Analytics</text>
   </g>
-
-  <rect x="1" y="1" width="858" height="152" rx="20" stroke="url(#mad-rim)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="858" height="146" rx="20" stroke="url(#ml-rim)" stroke-width="1.2"/>
 </svg>

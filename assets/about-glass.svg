@@ -1,68 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="128" viewBox="0 0 860 128" fill="none" role="img" aria-label="About Vineet Jain">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="118" viewBox="0 0 860 118" fill="none" role="img" aria-label="About Vineet Jain">
   <defs>
-    <clipPath id="ad-clip">
-      <rect x="1" y="1" width="858" height="126" rx="20"/>
-    </clipPath>
-    <linearGradient id="ad-bg" x1="0" y1="0" x2="860" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#0F1626"/>
+    <clipPath id="ac-clip"><rect x="1" y="1" width="858" height="116" rx="20"/></clipPath>
+    <linearGradient id="ac-bg" x1="0" y1="0" x2="860" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070C"/><stop offset="100%" stop-color="#080C15"/>
     </linearGradient>
-    <radialGradient id="ad-glow" cx="10%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="ac-glow" cx="12%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.22"/><stop offset="100%" stop-color="#312E81" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="ad-glow2" cx="95%" cy="85%" r="45%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="ad-glass" x1="0" y1="0" x2="860" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.085"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.025"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.055"/>
+    <linearGradient id="ac-glass" x1="0" y1="0" x2="860" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.035"/>
     </linearGradient>
-    <linearGradient id="ad-rim" x1="0" y1="0" x2="860" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    <linearGradient id="ac-rim" x1="0" y1="0" x2="860" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.09"/>
     </linearGradient>
   </defs>
 
-  <g clip-path="url(#ad-clip)">
-    <rect width="860" height="128" fill="url(#ad-bg)"/>
-    <rect width="860" height="128" fill="url(#ad-glow)"/>
-    <rect width="860" height="128" fill="url(#ad-glow2)"/>
-    <rect width="860" height="128" fill="url(#ad-glass)"/>
-
-    <!-- Top Specular Highlight Hairline -->
-    <line x1="28" y1="1.5" x2="832" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
-
-    <!-- Eyebrow Label -->
-    <circle cx="34" cy="30" r="3" fill="#38BDF8"/>
-    <text x="45" y="33.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="2">ABOUT</text>
-
-    <!-- Summary Copy -->
-    <text x="30" y="64" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#94A3B8">
-      Integrated M.Tech (AI &amp; ML) student at <tspan fill="#F1F5F9" font-weight="600">VIT Bhopal University</tspan> — <tspan fill="#F1F5F9" font-weight="600">8.37 CGPA</tspan>, graduating 2027.
+  <g clip-path="url(#ac-clip)">
+    <rect width="860" height="118" fill="url(#ac-bg)"/>
+    <rect width="860" height="118" fill="url(#ac-glow)"/>
+    <rect width="860" height="118" fill="url(#ac-glass)"/>
+    <line x1="28" y1="1.5" x2="832" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <text x="34" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="2">ABOUT</text>
+    <text x="34" y="64" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBD5E1">
+      Integrated M.Tech (AI &amp; ML) student at <tspan fill="#F8FAFC" font-weight="600">VIT Bhopal University</tspan> (<tspan fill="#F8FAFC" font-weight="600">8.37 CGPA</tspan>, graduating 2027).
     </text>
-    <text x="30" y="90" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.8" font-weight="400" fill="#94A3B8">
-      Building full-stack, mobile, and AI-driven products, and preparing for <tspan fill="#F1F5F9" font-weight="600">Data Engineering</tspan> roles.
+    <text x="34" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBD5E1">
+      Building full-stack, mobile, and AI-driven products while preparing for <tspan fill="#F8FAFC" font-weight="600">Data Engineering</tspan>.
     </text>
-
-    <!-- Vertical Divider -->
-    <line x1="628" y1="26" x2="628" y2="102" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
-
-    <!-- Right Compact Metrics -->
-    <g transform="translate(658, 0)">
-      <text x="0" y="65" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F1F5F9" letter-spacing="-0.5">8.37</text>
-      <text x="0" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.2">CGPA</text>
-
-      <text x="72" y="65" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#38BDF8" letter-spacing="-0.5">2027</text>
-      <text x="72" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.2">CLASS OF</text>
-
-      <text x="148" y="65" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#818CF8" letter-spacing="-0.5">11</text>
-      <text x="148" y="84" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.2">REPOS</text>
-    </g>
   </g>
-
-  <rect x="1" y="1" width="858" height="126" rx="20" stroke="url(#ad-rim)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="858" height="116" rx="20" stroke="url(#ac-rim)" stroke-width="1.2"/>
 </svg>
