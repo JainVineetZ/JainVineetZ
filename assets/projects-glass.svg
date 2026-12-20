@@ -48,15 +48,15 @@
       <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Next.js  ·  Expo  ·  Supabase  ·  React Three Fiber</text>
     </g>
 
-    <!-- Build 2: Inventory Manager & Biller (Private Build — Zero Repo URL) -->
+    <!-- Build 2: Inventory Manager & Biller (Public Repo Linked in README) -->
     <g transform="translate(33, 146)">
       <rect width="794" height="80" rx="16" fill="#FFFFFF" fill-opacity="0.042" stroke="url(#pg-card-rim)" stroke-width="1"/>
       <line x1="18" y1="0.8" x2="776" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.9"/>
       <text x="20" y="29" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC">Inventory Manager &amp; Biller</text>
-      <rect x="634" y="13" width="140" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="704" y="27.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="500" fill="#CBD5E1">Private Build · PWA</text>
+      <rect x="654" y="13" width="120" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="714" y="27.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="500" fill="#CBD5E1">Public · PWA</text>
       <text x="20" y="50" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">Mobile-first inventory &amp; billing web app with QR code scanning, pack/unit multipliers, and thermal receipt printing.</text>
-      <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Supabase  ·  Vercel  ·  Google OAuth  ·  Source repository kept private</text>
+      <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Supabase  ·  Vercel  ·  Google OAuth</text>
     </g>
 
     <!-- Build 3: ML & AI Systems -->

@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="266" viewBox="0 0 860 266" fill="none" role="img" aria-label="Experience &amp; Research">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="204" viewBox="0 0 860 204" fill="none" role="img" aria-label="Experience &amp; Competitions">
   <defs>
-    <clipPath id="eg-clip"><rect x="1" y="1" width="858" height="264" rx="22"/></clipPath>
-    <linearGradient id="eg-bg" x1="0" y1="0" x2="860" y2="266" gradientUnits="userSpaceOnUse">
+    <clipPath id="eg-clip"><rect x="1" y="1" width="858" height="202" rx="22"/></clipPath>
+    <linearGradient id="eg-bg" x1="0" y1="0" x2="860" y2="204" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#050811"/>
       <stop offset="100%" stop-color="#070B16"/>
     </linearGradient>
@@ -13,11 +13,11 @@
       <stop offset="0%" stop-color="#082F49" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#082F49" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="eg-glass" x1="0" y1="0" x2="860" y2="266" gradientUnits="userSpaceOnUse">
+    <linearGradient id="eg-glass" x1="0" y1="0" x2="860" y2="204" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.056"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.030"/>
     </linearGradient>
-    <linearGradient id="eg-rim" x1="0" y1="0" x2="860" y2="266" gradientUnits="userSpaceOnUse">
+    <linearGradient id="eg-rim" x1="0" y1="0" x2="860" y2="204" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
       <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
@@ -25,13 +25,13 @@
   </defs>
 
   <g clip-path="url(#eg-clip)">
-    <rect width="860" height="266" fill="url(#eg-bg)"/>
-    <rect width="860" height="266" fill="url(#eg-glow-1)"/>
-    <rect width="860" height="266" fill="url(#eg-glow-2)"/>
-    <rect width="860" height="266" fill="url(#eg-glass)"/>
+    <rect width="860" height="204" fill="url(#eg-bg)"/>
+    <rect width="860" height="204" fill="url(#eg-glow-1)"/>
+    <rect width="860" height="204" fill="url(#eg-glow-2)"/>
+    <rect width="860" height="204" fill="url(#eg-glass)"/>
     <line x1="30" y1="1.5" x2="830" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1"/>
 
-    <text x="34" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#94A3B8" letter-spacing="2">EXPERIENCE &amp; RESEARCH</text>
+    <text x="34" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#94A3B8" letter-spacing="2">EXPERIENCE &amp; COMPETITIONS</text>
 
     <!-- Entry 1: Ethnus -->
     <circle cx="40" cy="64" r="3.4" fill="#93C5FD"/>
@@ -41,23 +41,14 @@
     <text x="54" y="90" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#CBD5E1">Built and deployed 3 full-stack apps integrated with the Gemini Developer API: a Travel Booking platform,</text>
     <text x="54" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#CBD5E1">a validated Data Collection system using Regex &amp; Mongoose, and an E-Commerce app with React Context API.</text>
 
-    <line x1="34" y1="126" x2="826" y2="126" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
+    <line x1="34" y1="128" x2="826" y2="128" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
 
-    <!-- Entry 2: Master's Thesis -->
-    <circle cx="40" cy="154" r="3.4" fill="#CBD5E1"/>
-    <text x="54" y="158" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Master&apos;s Thesis — DSN 5068 (Phase 1, VIT Bhopal)</text>
-    <rect x="762" y="141" width="64" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-    <text x="794" y="155.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">2026</text>
-    <text x="54" y="180" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#CBD5E1">Completed Phase 1 research submission in Applied AI &amp; Machine Learning as part of the Integrated M.Tech program.</text>
-
-    <line x1="34" y1="198" x2="826" y2="198" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1"/>
-
-    <!-- Entry 3: Competitions -->
-    <circle cx="40" cy="224" r="3.4" fill="#94A3B8"/>
-    <text x="54" y="228" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Competitions &amp; Problem Solving</text>
-    <rect x="698" y="211" width="128" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-    <text x="762" y="225.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">Active Participant</text>
-    <text x="54" y="248" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#CBD5E1">Amazon ML Challenge  ·  HackWithInfy  ·  TCS CodeVita  ·  Tata Imagination Challenge</text>
+    <!-- Entry 2: Competitions -->
+    <circle cx="40" cy="156" r="3.4" fill="#94A3B8"/>
+    <text x="54" y="160" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Competitions &amp; Problem Solving</text>
+    <rect x="698" y="143" width="128" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <text x="762" y="157.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#CBD5E1">Active Participant</text>
+    <text x="54" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.4" fill="#CBD5E1">Amazon ML Challenge  ·  HackWithInfy  ·  TCS CodeVita  ·  Tata Imagination Challenge</text>
   </g>
-  <rect x="1" y="1" width="858" height="264" rx="22" stroke="url(#eg-rim)" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="202" rx="22" stroke="url(#eg-rim)" stroke-width="1"/>
 </svg>

@@ -10,13 +10,21 @@
 
 <br/><br/>
 
-<img alt="Experience &amp; Research — Ethnus MERN Full Stack with AI · Master's Thesis DSN 5068 (Phase 1) · Competitions &amp; Problem Solving" src="./assets/experience-glass.svg" width="100%" />
+<img alt="Experience &amp; Competitions — Ethnus MERN Full Stack with AI · Competitions &amp; Problem Solving" src="./assets/experience-glass.svg" width="100%" />
 
 <br/><br/>
 
-<img alt="Featured Builds &amp; Systems — MilkMitra (Public), Inventory Manager &amp; Biller (Private Build · PWA), ML &amp; AI Systems (Public)" src="./assets/projects-glass.svg" width="100%" />
+<img alt="Featured Builds &amp; Systems — MilkMitra (Public), Inventory Manager &amp; Biller (Public · PWA), ML &amp; AI Systems (Public)" src="./assets/projects-glass.svg" width="100%" />
 
-<br/><br/>
+<p>
+  <sub>
+    <a href="https://github.com/JainVineetZ/MilkMitra">MilkMitra</a> ·
+    <a href="https://github.com/JainVineetZ/inventory-billing-pwa">Inventory Manager &amp; Biller</a> ·
+    <a href="https://github.com/JainVineetZ?tab=repositories">ML &amp; AI Systems</a>
+  </sub>
+</p>
+
+<br/>
 
 <a href="https://github.com/JainVineetZ?tab=repositories">
   <img alt="Public Repositories — MilkMitra, USB-Camera, PRAGATI, StressSense-AI, MemoryCompanion, ParkPulse" src="./assets/repos-glass.svg" width="100%" />
