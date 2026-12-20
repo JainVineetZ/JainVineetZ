@@ -1,40 +1,39 @@
 <div align="center">
 
 <a href="https://jainvineetz.github.io/">
-  <img alt="Vineet Jain — Integrated M.Tech in AI &amp; ML · Full-Stack &amp; Data Engineering" src="./assets/hero-clean.svg" width="100%" />
+  <img alt="Vineet Jain — Integrated M.Tech in AI &amp; ML · Full-Stack &amp; Mobile Systems · Data Engineering" src="./assets/hero-clean.svg" width="100%" />
 </a>
 
 <br/><br/>
 
-<a href="https://jainvineetz.github.io/"><strong>Open Interactive Portfolio &nbsp;&#8599;</strong></a>
+<a href="https://jainvineetz.github.io/"><strong>Launch Interactive Dark Glass Portfolio &nbsp;&#8599;</strong></a>
 
 <br/><br/>
 
-<img alt="About Vineet Jain — Integrated M.Tech (AI &amp; ML) at VIT Bhopal University, 8.37 CGPA, graduating 2027" src="./assets/about-glass.svg" width="100%" />
+<img alt="About Vineet Jain — VIT Bhopal University, 8.37 CGPA, graduating 2027, featuring virat-kirana-biller" src="./assets/about-glass.svg" width="100%" />
 
 <br/><br/>
 
-<p>
-  <a href="https://github.com/JainVineetZ/MilkMitra">
-    <img alt="Milk Mitra — Multi-role web &amp; Android dairy marketplace" src="./assets/card-milk-mitra.svg" width="48.9%" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/JainVineetZ/inventory-billing-pwa">
-    <img alt="virat-kirana-biller — Mobile-first inventory &amp; billing PWA" src="./assets/card-kirana-biller.svg" width="48.9%" />
-  </a>
-</p>
+<a href="https://github.com/JainVineetZ?tab=repositories">
+  <img alt="Popular Repositories — MilkMitra, USB-Camera, PRAGATI, StressSense-AI, MemoryCompanion, ParkPulse" src="./assets/repos-glass.svg" width="100%" />
+</a>
 
 <p>
-  <a href="https://github.com/JainVineetZ?tab=repositories">
-    <img alt="ML &amp; AI Systems — ANN models and full-stack apps with Gemini API" src="./assets/card-ml-ai.svg" width="100%" />
-  </a>
-</p>
-
-<p>
-  <img alt="Tech Stack — Core, Systems &amp; Web, AI &amp; Data" src="./assets/stack-glass.svg" width="100%" />
+  <sub>
+    <a href="https://github.com/JainVineetZ/MilkMitra">MilkMitra</a> ·
+    <a href="https://github.com/JainVineetZ/USB-Camera">USB-Camera</a> ·
+    <a href="https://github.com/JainVineetZ/PRAGATI">PRAGATI</a> ·
+    <a href="https://github.com/JainVineetZ/StressSense-AI">StressSense-AI</a> ·
+    <a href="https://github.com/JainVineetZ/MemoryCompanion">MemoryCompanion</a> ·
+    <a href="https://github.com/JainVineetZ/ParkPulse">ParkPulse</a>
+  </sub>
 </p>
 
 <br/>
+
+<img alt="Tech Stack — Core, Systems &amp; Web, AI &amp; Data" src="./assets/stack-glass.svg" width="100%" />
+
+<br/><br/>
 
 <p>
   <a href="https://github.com/JainVineetZ">GitHub</a>
@@ -42,6 +41,8 @@
   <a href="https://linkedin.com/in/your-linkedin-handle">LinkedIn</a>
   &nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="mailto:your-email@example.com">Email</a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://jainvineetz.github.io/">Portfolio</a>
 </p>
 
 </div>

@@ -1,32 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="118" viewBox="0 0 860 118" fill="none" role="img" aria-label="About Vineet Jain">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="136" viewBox="0 0 860 136" fill="none" role="img" aria-label="About Vineet Jain &amp; Featured Highlights">
   <defs>
-    <clipPath id="ac-clip"><rect x="1" y="1" width="858" height="116" rx="20"/></clipPath>
-    <linearGradient id="ac-bg" x1="0" y1="0" x2="860" y2="118" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#05070C"/><stop offset="100%" stop-color="#080C15"/>
+    <clipPath id="ag-clip"><rect x="1" y="1" width="858" height="134" rx="22"/></clipPath>
+    <linearGradient id="ag-bg" x1="0" y1="0" x2="860" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#070B16"/>
     </linearGradient>
-    <radialGradient id="ac-glow" cx="12%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#312E81" stop-opacity="0.22"/><stop offset="100%" stop-color="#312E81" stop-opacity="0"/>
+    <radialGradient id="ag-glow" cx="12%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="ac-glass" x1="0" y1="0" x2="860" y2="118" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.035"/>
+    <radialGradient id="ag-glow-2" cx="88%" cy="85%" r="48%">
+      <stop offset="0%" stop-color="#082F49" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#082F49" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ag-glass" x1="0" y1="0" x2="860" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.056"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.032"/>
     </linearGradient>
-    <linearGradient id="ac-rim" x1="0" y1="0" x2="860" y2="118" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+    <linearGradient id="ag-rim" x1="0" y1="0" x2="860" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
     </linearGradient>
   </defs>
 
-  <g clip-path="url(#ac-clip)">
-    <rect width="860" height="118" fill="url(#ac-bg)"/>
-    <rect width="860" height="118" fill="url(#ac-glow)"/>
-    <rect width="860" height="118" fill="url(#ac-glass)"/>
-    <line x1="28" y1="1.5" x2="832" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
-    <text x="34" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="2">ABOUT</text>
-    <text x="34" y="64" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBD5E1">
+  <g clip-path="url(#ag-clip)">
+    <rect width="860" height="136" fill="url(#ag-bg)"/>
+    <rect width="860" height="136" fill="url(#ag-glow)"/>
+    <rect width="860" height="136" fill="url(#ag-glow-2)"/>
+    <rect width="860" height="136" fill="url(#ag-glass)"/>
+    <line x1="30" y1="1.5" x2="830" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1"/>
+
+    <text x="34" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#64748B" letter-spacing="2">ABOUT</text>
+    <text x="34" y="64" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">
       Integrated M.Tech (AI &amp; ML) student at <tspan fill="#F8FAFC" font-weight="600">VIT Bhopal University</tspan> (<tspan fill="#F8FAFC" font-weight="600">8.37 CGPA</tspan>, graduating 2027).
     </text>
-    <text x="34" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#CBD5E1">
+    <text x="34" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#CBD5E1">
       Building full-stack, mobile, and AI-driven products while preparing for <tspan fill="#F8FAFC" font-weight="600">Data Engineering</tspan>.
     </text>
+    <text x="34" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">
+      Featured highlight: <tspan fill="#38BDF8" font-weight="600">virat-kirana-biller</tspan> — Mobile-first inventory &amp; billing PWA with QR scanning and thermal receipt printing.
+    </text>
   </g>
-  <rect x="1" y="1" width="858" height="116" rx="20" stroke="url(#ac-rim)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="858" height="134" rx="22" stroke="url(#ag-rim)" stroke-width="1"/>
 </svg>

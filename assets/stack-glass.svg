@@ -1,95 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="218" viewBox="0 0 860 218" fill="none" role="img" aria-label="Tech Stack — Core, Systems &amp; Web, AI &amp; Data">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="236" viewBox="0 0 860 236" fill="none" role="img" aria-label="Tech Stack — Core, Systems &amp; Web, AI &amp; Data">
   <defs>
-    <clipPath id="sg-clip">
-      <rect x="1" y="1" width="858" height="216" rx="16"/>
-    </clipPath>
-    <linearGradient id="sg-bg" x1="0" y1="0" x2="860" y2="218" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#07090F"/>
-      <stop offset="100%" stop-color="#090D16"/>
+    <clipPath id="sg-clip"><rect x="1" y="1" width="858" height="234" rx="18"/></clipPath>
+    <linearGradient id="sg-bg" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="100%" stop-color="#080C16"/>
     </linearGradient>
-    <radialGradient id="sg-glow-1" cx="14%" cy="18%" r="52%">
-      <stop offset="0%" stop-color="#312E81" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#312E81" stop-opacity="0"/>
+    <radialGradient id="sg-glow-1" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="sg-glow-2" cx="88%" cy="84%" r="50%">
-      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#1E293B" stop-opacity="0"/>
+    <radialGradient id="sg-glow-2" cx="88%" cy="84%" r="52%">
+      <stop offset="0%" stop-color="#082F49" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#082F49" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="sg-glass" x1="0" y1="0" x2="860" y2="218" gradientUnits="userSpaceOnUse">
+    <linearGradient id="sg-glass" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.055"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.025"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.042"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.030"/>
     </linearGradient>
-    <linearGradient id="sg-rim" x1="0" y1="0" x2="860" y2="218" gradientUnits="userSpaceOnUse">
+    <linearGradient id="sg-rim" x1="0" y1="0" x2="860" y2="236" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
     </linearGradient>
   </defs>
 
   <g clip-path="url(#sg-clip)">
-    <rect width="860" height="218" fill="url(#sg-bg)"/>
-    <rect width="860" height="218" fill="url(#sg-glow-1)"/>
-    <rect width="860" height="218" fill="url(#sg-glow-2)"/>
-    <rect width="860" height="218" fill="url(#sg-glass)"/>
-    <line x1="24" y1="1.5" x2="836" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <rect width="860" height="236" fill="url(#sg-bg)"/>
+    <rect width="860" height="236" fill="url(#sg-glow-1)"/>
+    <rect width="860" height="236" fill="url(#sg-glow-2)"/>
+    <rect width="860" height="236" fill="url(#sg-glass)"/>
+    <line x1="28" y1="1.5" x2="832" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1"/>
 
-    <!-- Quiet Minimal Section Label -->
-    <text x="34" y="36" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">STACK</text>
+    <text x="34" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#64748B" letter-spacing="2">TECH STACK</text>
 
     <!-- Row 1: Core -->
-    <text x="34" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#64748B">Core</text>
-    <rect x="166" y="63" width="59" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="195.5" y="80.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Python</text>
-    <rect x="233" y="63" width="82" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="274.0" y="80.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">TypeScript</text>
-    <rect x="323" y="63" width="82" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="364.0" y="80.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">JavaScript</text>
-    <rect x="413" y="63" width="44" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="435.0" y="80.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">SQL</text>
-    <rect x="465" y="63" width="47" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="488.5" y="80.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Java</text>
-    <rect x="520" y="63" width="55" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="547.5" y="80.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Kotlin</text>
+    <g transform="translate(34, 72)" stroke="#64748B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M5 3 L1 7 L5 11 M11 3 L15 7 L11 11"/>
+    </g>
+    <text x="58" y="83.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Core</text>
+    <rect x="194" y="65" width="59" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="206" y1="65.8" x2="241" y2="65.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="223.5" y="82.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Python</text>
+    <rect x="261" y="65" width="82" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="273" y1="65.8" x2="331" y2="65.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="302.0" y="82.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">TypeScript</text>
+    <rect x="351" y="65" width="82" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="363" y1="65.8" x2="421" y2="65.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="392.0" y="82.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">JavaScript</text>
+    <rect x="441" y="65" width="43" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="453" y1="65.8" x2="472" y2="65.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="462.5" y="82.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">SQL</text>
+    <rect x="492" y="65" width="47" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="504" y1="65.8" x2="527" y2="65.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="515.5" y="82.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Java</text>
+    <rect x="547" y="65" width="55" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="559" y1="65.8" x2="590" y2="65.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="574.5" y="82.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Kotlin</text>
 
-    <line x1="34" y1="106" x2="826" y2="106" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="34" y1="112" x2="826" y2="112" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
 
     <!-- Row 2: Systems & Web -->
-    <text x="34" y="135" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#64748B">Systems &amp; Web</text>
-    <rect x="166" y="118" width="61" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="196.5" y="135.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Next.js</text>
-    <rect x="235" y="118" width="53" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="261.5" y="135.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">React</text>
-    <rect x="296" y="118" width="47" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="319.5" y="135.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Expo</text>
-    <rect x="351" y="118" width="93" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="397.5" y="135.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Tailwind CSS</text>
-    <rect x="452" y="118" width="72" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="488.0" y="135.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Supabase</text>
-    <rect x="532" y="118" width="65" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="564.5" y="135.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">FastAPI</text>
-    <rect x="605" y="118" width="57" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="633.5" y="135.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Vercel</text>
+    <g transform="translate(34, 130)" stroke="#64748B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="1" y="2" width="14" height="10" rx="2"/><path d="M1 6 H15"/>
+    </g>
+    <text x="58" y="141.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">Systems &amp; Web</text>
+    <rect x="194" y="123" width="61" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="206" y1="123.8" x2="243" y2="123.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="224.5" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Next.js</text>
+    <rect x="263" y="123" width="53" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="275" y1="123.8" x2="304" y2="123.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="289.5" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">React</text>
+    <rect x="324" y="123" width="47" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="336" y1="123.8" x2="359" y2="123.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="347.5" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Expo</text>
+    <rect x="379" y="123" width="92" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="391" y1="123.8" x2="459" y2="123.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="425.0" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Tailwind CSS</text>
+    <rect x="479" y="123" width="71" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="491" y1="123.8" x2="538" y2="123.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="514.5" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Supabase</text>
+    <rect x="558" y="123" width="65" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="570" y1="123.8" x2="611" y2="123.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="590.5" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">FastAPI</text>
+    <rect x="631" y="123" width="57" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="643" y1="123.8" x2="676" y2="123.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="659.5" y="140.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Vercel</text>
 
-    <line x1="34" y1="161" x2="826" y2="161" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/>
+    <line x1="34" y1="170" x2="826" y2="170" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
 
     <!-- Row 3: AI & Data -->
-    <text x="34" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#64748B">AI &amp; Data</text>
-    <rect x="166" y="173" width="67" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="199.5" y="190.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">PyTorch</text>
-    <rect x="241" y="173" width="85" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="283.5" y="190.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">TensorFlow</text>
-    <rect x="334" y="173" width="88" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="378.0" y="190.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">scikit-learn</text>
-    <rect x="430" y="173" width="59" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="459.5" y="190.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Pandas</text>
-    <rect x="497" y="173" width="57" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="525.5" y="190.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">NumPy</text>
-    <rect x="562" y="173" width="71" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="597.5" y="190.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Power BI</text>
-    <rect x="641" y="173" width="80" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
-    <text x="681.0" y="190.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#E2E8F0">Gemini API</text>
+    <g transform="translate(34, 188)" stroke="#64748B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <rect x="1.5" y="7" width="3" height="6" rx="0.8"/><rect x="6.5" y="4" width="3" height="9" rx="0.8"/><rect x="11.5" y="1.5" width="3" height="11.5" rx="0.8"/>
+    </g>
+    <text x="58" y="199.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#94A3B8">AI &amp; Data</text>
+    <rect x="194" y="181" width="66" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="206" y1="181.8" x2="248" y2="181.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="227.0" y="198.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">PyTorch</text>
+    <rect x="268" y="181" width="85" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="280" y1="181.8" x2="341" y2="181.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="310.5" y="198.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">TensorFlow</text>
+    <rect x="361" y="181" width="85" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="373" y1="181.8" x2="434" y2="181.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="403.5" y="198.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">scikit-learn</text>
+    <rect x="454" y="181" width="59" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="466" y1="181.8" x2="501" y2="181.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="483.5" y="198.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Pandas</text>
+    <rect x="521" y="181" width="57" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="533" y1="181.8" x2="566" y2="181.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="549.5" y="198.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">NumPy</text>
+    <rect x="586" y="181" width="70" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="598" y1="181.8" x2="644" y2="181.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="621.0" y="198.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Power BI</text>
+    <rect x="664" y="181" width="79" height="28" rx="14.0" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="676" y1="181.8" x2="731" y2="181.8" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8"/>
+    <text x="703.5" y="198.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.1" font-weight="500" fill="#E2E8F0">Gemini API</text>
   </g>
 
-  <rect x="1" y="1" width="858" height="216" rx="16" stroke="url(#sg-rim)" stroke-width="1"/>
+  <rect x="1" y="1" width="858" height="234" rx="18" stroke="url(#sg-rim)" stroke-width="1"/>
 </svg>
