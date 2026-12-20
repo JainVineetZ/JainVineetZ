@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="332" viewBox="0 0 860 332" fill="none" role="img" aria-label="Featured Builds &amp; Systems">
+  <defs>
+    <clipPath id="pg-clip"><rect x="1" y="1" width="858" height="330" rx="22"/></clipPath>
+    <linearGradient id="pg-bg" x1="0" y1="0" x2="860" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#070B16"/>
+    </linearGradient>
+    <radialGradient id="pg-glow-1" cx="12%" cy="18%" r="50%">
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pg-glow-2" cx="88%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#082F49" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#082F49" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pg-glass" x1="0" y1="0" x2="860" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.056"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.030"/>
+    </linearGradient>
+    <linearGradient id="pg-rim" x1="0" y1="0" x2="860" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="pg-card-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#pg-clip)">
+    <rect width="860" height="332" fill="url(#pg-bg)"/>
+    <rect width="860" height="332" fill="url(#pg-glow-1)"/>
+    <rect width="860" height="332" fill="url(#pg-glow-2)"/>
+    <rect width="860" height="332" fill="url(#pg-glass)"/>
+    <line x1="30" y1="1.5" x2="830" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1"/>
+
+    <text x="34" y="34" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#94A3B8" letter-spacing="2">FEATURED BUILDS &amp; SYSTEMS</text>
+
+    <!-- Build 1: MilkMitra -->
+    <g transform="translate(33, 52)">
+      <rect width="794" height="80" rx="16" fill="#FFFFFF" fill-opacity="0.042" stroke="url(#pg-card-rim)" stroke-width="1"/>
+      <line x1="18" y1="0.8" x2="776" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.9"/>
+      <text x="20" y="29" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC">MilkMitra</text>
+      <rect x="614" y="13" width="160" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="694" y="27.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="500" fill="#CBD5E1">Public · Web &amp; Android</text>
+      <text x="20" y="50" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">Multi-role dairy marketplace connecting farmers, vets, feed retailers, and traders with bilingual Hindi/English support.</text>
+      <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Next.js  ·  Expo  ·  Supabase  ·  React Three Fiber</text>
+    </g>
+
+    <!-- Build 2: Inventory Manager & Biller (Private Build — Zero Repo URL) -->
+    <g transform="translate(33, 146)">
+      <rect width="794" height="80" rx="16" fill="#FFFFFF" fill-opacity="0.042" stroke="url(#pg-card-rim)" stroke-width="1"/>
+      <line x1="18" y1="0.8" x2="776" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.9"/>
+      <text x="20" y="29" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC">Inventory Manager &amp; Biller</text>
+      <rect x="634" y="13" width="140" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="704" y="27.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="500" fill="#CBD5E1">Private Build · PWA</text>
+      <text x="20" y="50" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">Mobile-first inventory &amp; billing web app with QR code scanning, pack/unit multipliers, and thermal receipt printing.</text>
+      <text x="20" y="68" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#94A3B8">Supabase  ·  Vercel  ·  Google OAuth  ·  Source repository kept private</text>
+    </g>
+
+    <!-- Build 3: ML & AI Systems -->
+    <g transform="translate(33, 240)">
+      <rect width="794" height="72" rx="16" fill="#FFFFFF" fill-opacity="0.042" stroke="url(#pg-card-rim)" stroke-width="1"/>
+      <line x1="18" y1="0.8" x2="776" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.9"/>
+      <text x="20" y="29" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC">ML &amp; AI Systems</text>
+      <rect x="638" y="13" width="136" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+      <text x="706" y="27.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.1" font-weight="500" fill="#CBD5E1">Public · Applied AI</text>
+      <text x="20" y="52" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#CBD5E1">Neural network models for heart failure prediction and handwritten digit recognition, alongside collaborative AI builds.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="858" height="330" rx="22" stroke="url(#pg-rim)" stroke-width="1"/>
+</svg>

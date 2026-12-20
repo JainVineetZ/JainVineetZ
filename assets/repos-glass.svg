@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="446" viewBox="0 0 860 446" fill="none" role="img" aria-label="Popular Repositories — MilkMitra, USB-Camera, PRAGATI, StressSense-AI, MemoryCompanion, ParkPulse">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="446" viewBox="0 0 860 446" fill="none" role="img" aria-label="Public Repositories — MilkMitra, USB-Camera, PRAGATI, StressSense-AI, MemoryCompanion, ParkPulse">
   <defs>
     <clipPath id="rg-clip"><rect x="1" y="1" width="858" height="444" rx="22"/></clipPath>
     <linearGradient id="rg-bg" x1="0" y1="0" x2="860" y2="446" gradientUnits="userSpaceOnUse">
@@ -35,9 +35,8 @@
     <rect width="860" height="446" fill="url(#rg-glow-2)"/>
     <rect width="860" height="446" fill="url(#rg-glow-3)"/>
     <line x1="30" y1="1.5" x2="830" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="1"/>
-
-    <text x="34" y="36" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#64748B" letter-spacing="2">POPULAR REPOSITORIES</text>
-    <text x="826" y="36" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Click to explore on GitHub  ↗</text>
+    <text x="34" y="36" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="600" fill="#94A3B8" letter-spacing="2">PUBLIC REPOSITORIES</text>
+    <text x="826" y="36" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Explore on GitHub  ↗</text>
     
     <g>
       <rect x="33" y="58" width="388" height="108" rx="18"
@@ -48,12 +47,12 @@
       <text x="53" y="91" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC" letter-spacing="-0.25">MilkMitra</text>
       <rect x="351" y="74" width="50" height="22" rx="11"
             fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="376" y="88.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#94A3B8">Public</text>
+      <text x="376" y="88.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#CBD5E1">Public</text>
       <text x="53" y="124" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Multi-role dairy marketplace &amp; workflows.</text>
       
       <circle cx="58" cy="150" r="4" fill="#3178C6"/>
       <text x="68" y="153.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">TypeScript</text>
-      <text x="399" y="154" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">↗</text>
+      <text x="399" y="154" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">↗</text>
     </g>
     <g>
       <rect x="439" y="58" width="388" height="108" rx="18"
@@ -64,12 +63,12 @@
       <text x="459" y="91" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC" letter-spacing="-0.25">USB-Camera</text>
       <rect x="757" y="74" width="50" height="22" rx="11"
             fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="782" y="88.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#94A3B8">Public</text>
+      <text x="782" y="88.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#CBD5E1">Public</text>
       <text x="459" y="124" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Android USB camera capture &amp; stream utility.</text>
       
       <circle cx="464" cy="150" r="4" fill="#A97BFF"/>
       <text x="474" y="153.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Kotlin</text>
-      <text x="805" y="154" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">↗</text>
+      <text x="805" y="154" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">↗</text>
     </g>
     <g>
       <rect x="33" y="182" width="388" height="108" rx="18"
@@ -80,12 +79,12 @@
       <text x="53" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC" letter-spacing="-0.25">PRAGATI</text>
       <rect x="351" y="198" width="50" height="22" rx="11"
             fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="376" y="212.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#94A3B8">Public</text>
+      <text x="376" y="212.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#CBD5E1">Public</text>
       <text x="53" y="248" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Web platform &amp; applied workflows.</text>
       
       <circle cx="58" cy="274" r="4" fill="#F1E05A"/>
       <text x="68" y="277.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">JavaScript</text>
-      <text x="399" y="278" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">↗</text>
+      <text x="399" y="278" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">↗</text>
     </g>
     <g>
       <rect x="439" y="182" width="388" height="108" rx="18"
@@ -96,12 +95,12 @@
       <text x="459" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC" letter-spacing="-0.25">StressSense-AI</text>
       <rect x="757" y="198" width="50" height="22" rx="11"
             fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="782" y="212.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#94A3B8">Public</text>
-      <text x="459" y="240" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Made in collaboration.</text>
-      <text x="459" y="259" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#64748B">Forked from Annshikaa/StressSense-AI</text>
+      <text x="782" y="212.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#CBD5E1">Public</text>
+      <text x="459" y="240" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Collaboration.</text>
+      <text x="459" y="259" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#94A3B8">Forked from Annshikaa/StressSense-AI</text>
       <circle cx="464" cy="274" r="4" fill="#B07219"/>
       <text x="474" y="277.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Java</text>
-      <text x="805" y="278" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">↗</text>
+      <text x="805" y="278" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">↗</text>
     </g>
     <g>
       <rect x="33" y="306" width="388" height="108" rx="18"
@@ -112,12 +111,12 @@
       <text x="53" y="339" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC" letter-spacing="-0.25">MemoryCompanion</text>
       <rect x="351" y="322" width="50" height="22" rx="11"
             fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="376" y="336.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#94A3B8">Public</text>
-      <text x="53" y="364" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">In collaboration.</text>
-      <text x="53" y="383" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#64748B">Forked from Annshikaa/MemoryCompanion</text>
+      <text x="376" y="336.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#CBD5E1">Public</text>
+      <text x="53" y="364" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Collaboration.</text>
+      <text x="53" y="383" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#94A3B8">Forked from Annshikaa/MemoryCompanion</text>
       <circle cx="58" cy="398" r="4" fill="#3178C6"/>
       <text x="68" y="401.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">TypeScript</text>
-      <text x="399" y="402" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">↗</text>
+      <text x="399" y="402" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">↗</text>
     </g>
     <g>
       <rect x="439" y="306" width="388" height="108" rx="18"
@@ -128,12 +127,12 @@
       <text x="459" y="339" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#F8FAFC" letter-spacing="-0.25">ParkPulse</text>
       <rect x="757" y="322" width="50" height="22" rx="11"
             fill="#FFFFFF" fill-opacity="0.068" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="782" y="336.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#94A3B8">Public</text>
-      <text x="459" y="364" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Smart parking &amp; AI tooling.</text>
-      <text x="459" y="383" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#64748B">Forked from Annshikaa/ParkPulse</text>
+      <text x="782" y="336.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" fill="#CBD5E1">Public</text>
+      <text x="459" y="364" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Collaboration.</text>
+      <text x="459" y="383" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" fill="#94A3B8">Forked from Annshikaa/ParkPulse</text>
       <circle cx="464" cy="398" r="4" fill="#3572A5"/>
       <text x="474" y="401.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#94A3B8">Python</text>
-      <text x="805" y="402" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748B">↗</text>
+      <text x="805" y="402" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">↗</text>
     </g>
   </g>
 

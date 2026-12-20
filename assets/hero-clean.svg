@@ -7,23 +7,23 @@
       <stop offset="100%" stop-color="#030508"/>
     </linearGradient>
     <radialGradient id="hc-orb-indigo" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#1E1B4B" stop-opacity="0.90"/>
       <stop offset="55%" stop-color="#1E1B4B" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="hc-orb-violet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2E1065" stop-opacity="0.72"/>
-      <stop offset="55%" stop-color="#2E1065" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#2E1065" stop-opacity="0.68"/>
+      <stop offset="55%" stop-color="#2E1065" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#2E1065" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="hc-orb-cyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#082F49" stop-opacity="0.88"/>
+      <stop offset="0%" stop-color="#082F49" stop-opacity="0.86"/>
       <stop offset="60%" stop-color="#082F49" stop-opacity="0.18"/>
       <stop offset="100%" stop-color="#082F49" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="hc-pane" x1="0" y1="0" x2="860" y2="248" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.062"/>
-      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.028"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.030"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.044"/>
     </linearGradient>
     <linearGradient id="hc-spec-rim" x1="0" y1="0" x2="860" y2="248" gradientUnits="userSpaceOnUse">
@@ -34,7 +34,7 @@
     </linearGradient>
     <linearGradient id="hc-title" x1="0" y1="88" x2="0" y2="152" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
     </linearGradient>
     <filter id="hc-blur" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="28"/>
@@ -66,24 +66,23 @@
       100% { transform: scale(2.1); opacity: 0; }
     }
     @keyframes hcCycle1 {
-      0%, 27% { opacity: 1; transform: translateY(0px); }
-      33%, 94% { opacity: 0; transform: translateY(-6px); }
+      0%, 29% { opacity: 1; transform: translateY(0px); }
+      33%, 96% { opacity: 0; transform: translateY(-6px); }
       100% { opacity: 1; transform: translateY(0px); }
     }
     @keyframes hcCycle2 {
-      0%, 29% { opacity: 0; transform: translateY(6px); }
-      35%, 60% { opacity: 1; transform: translateY(0px); }
+      0%, 31% { opacity: 0; transform: translateY(6px); }
+      35%, 62% { opacity: 1; transform: translateY(0px); }
       66%, 100% { opacity: 0; transform: translateY(-6px); }
     }
     @keyframes hcCycle3 {
-      0%, 62% { opacity: 0; transform: translateY(6px); }
-      68%, 92% { opacity: 1; transform: translateY(0px); }
+      0%, 64% { opacity: 0; transform: translateY(6px); }
+      68%, 94% { opacity: 1; transform: translateY(0px); }
       98%, 100% { opacity: 0; transform: translateY(-6px); }
     }
   </style>
 
   <g clip-path="url(#hc-clip)">
-    <!-- Deep Obsidian Canvas + Abstract Ambient Pools (zero objects) -->
     <rect width="860" height="248" fill="url(#hc-canvas)"/>
     <g filter="url(#hc-blur)">
       <ellipse class="hc-orb-1" cx="180" cy="48" rx="280" ry="150" fill="url(#hc-orb-indigo)"/>
@@ -91,45 +90,49 @@
       <ellipse cx="520" cy="24" rx="220" ry="110" fill="url(#hc-orb-cyan)"/>
     </g>
 
-    <!-- Floating Mid Frosted Glass Pane -->
     <rect x="16" y="16" width="828" height="216" rx="18" fill="url(#hc-pane)" stroke="url(#hc-spec-rim)" stroke-width="1"/>
-    <!-- Top Specular Highlight -->
     <line x1="40" y1="17" x2="820" y2="17" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
 
-    <!-- Elevated Status Pill -->
+    <!-- Top-left Status Pill -->
     <g transform="translate(42, 40)">
-      <rect x="0" y="0" width="220" height="28" rx="14"
-            fill="#FFFFFF" fill-opacity="0.068"
+      <rect x="0" y="0" width="218" height="28" rx="14"
+            fill="#FFFFFF" fill-opacity="0.072"
             stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-      <circle class="hc-dot-pulse" cx="16" cy="14" r="3.8" fill="#38BDF8"/>
-      <circle cx="16" cy="14" r="3.2" fill="#38BDF8"/>
-      <text x="29" y="17.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">Open to Opportunities • 2027</text>
+      <circle class="hc-dot-pulse" cx="16" cy="14" r="3.8" fill="#93C5FD"/>
+      <circle cx="16" cy="14" r="3.2" fill="#93C5FD"/>
+      <text x="29" y="17.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#E2E8F0">Open to Opportunities · 2027</text>
     </g>
 
-    <!-- Elevated Right Meta Pill -->
+    <!-- Top-right Academic Pill -->
     <g transform="translate(658, 40)">
       <rect x="0" y="0" width="160" height="28" rx="14"
-            fill="#FFFFFF" fill-opacity="0.068"
-            stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
-      <text x="80" y="17.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#CBD5E1">VIT Bhopal  •  8.37 CGPA</text>
+            fill="#FFFFFF" fill-opacity="0.072"
+            stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1"/>
+      <text x="80" y="17.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#CBD5E1">VIT Bhopal · 8.37 CGPA</text>
     </g>
 
     <!-- Hero Title -->
-    <text x="42" y="132" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="url(#hc-title)" letter-spacing="-1.5">Vineet Jain</text>
+    <text x="42" y="130" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="url(#hc-title)" letter-spacing="-1.5">Vineet Jain</text>
 
-    <!-- Smooth CSS-in-SVG Fade/Slide Cycling Role Subtitle -->
+    <!-- High-Contrast Smooth Cycling Role Subtitle (#E2E8F0 / #93C5FD / #CBD5E1) -->
     <g font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="-0.1">
-      <text class="hc-role-1" x="44" y="164" fill="#38BDF8">Integrated M.Tech in AI &amp; ML</text>
-      <text class="hc-role-2" x="44" y="164" fill="#818CF8">Full-Stack &amp; Mobile Systems</text>
-      <text class="hc-role-3" x="44" y="164" fill="#E2E8F0">Data Engineering  •  Python &amp; SQL</text>
+      <text class="hc-role-1" x="44" y="162" fill="#E2E8F0">Integrated M.Tech in AI &amp; ML</text>
+      <text class="hc-role-2" x="44" y="162" fill="#93C5FD">Full-Stack &amp; Mobile Systems</text>
+      <text class="hc-role-3" x="44" y="162" fill="#CBD5E1">Data Engineering · Python &amp; SQL</text>
     </g>
 
-    <!-- Subtle Hairline -->
-    <line x1="44" y1="188" x2="816" y2="188" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="44" y1="184" x2="816" y2="184" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
 
-    <!-- Minimal Footer Meta Line -->
     <text x="44" y="210" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.6" font-weight="500" fill="#94A3B8">India  ·  Graduating 2027  ·  <tspan fill="#CBD5E1">@JainVineetZ</tspan></text>
-    <text x="816" y="210" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.4" font-weight="500" fill="#38BDF8">Interactive Experience  ↗</text>
+
+    <!-- Cohesive Primary Frosted Glass CTA Pill inside Hero -->
+    <g transform="translate(646, 193)">
+      <rect x="0" y="0" width="172" height="27" rx="13.5"
+            fill="#FFFFFF" fill-opacity="0.085"
+            stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="14" y1="0.8" x2="158" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="0.9"/>
+      <text x="86" y="17.2" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#F8FAFC" letter-spacing="0.1">Interactive Experience  ↗</text>
+    </g>
   </g>
 
   <rect x="1" y="1" width="858" height="246" rx="22" stroke="url(#hc-spec-rim)" stroke-width="1"/>
